@@ -426,7 +426,7 @@ step_macos() {
 	if ! [[ -e "$autoupdate_plist" ]] || ! launchctl print "gui/$UID/$autoupdate_label" >/dev/null 2>&1; then
 		log_info "Configuring brew autoupdate (every 12 h, including casks)..."
 		brew tap homebrew/autoupdate
-		brew autoupdate start 43200 --upgrade --cleanup
+		brew autoupdate start 43200 --upgrade --cleanup --notify-on-error
 	fi
 	brew autoupdate status
 

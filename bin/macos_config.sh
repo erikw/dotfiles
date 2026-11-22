@@ -252,6 +252,7 @@ fi
 # * For dual monitors: For all applications in dock: Right click > Option > assign to correct monitor and desktop.
 
 # Dim hidden apps (CMD+H) in the dock.
+# TODO this does not seem to work anymore
 defaults write com.apple.Dock showhidden -boolean yes
 
 # Add two space separators in dock, to organize icons to correspond to which monitor I want them to be open on. Let them be order by the Spaces order too.
@@ -502,6 +503,8 @@ defaults write com.apple.finder NewWindowTargetPath -string "file://$HOME/"
 # * When junk mail arrives: Move it to the Junk mailbox
 ### Viewing
 # * Check "Automatically view next message after discarding or archiving a message"
+### Composing
+# * Undo send delay: 30 seconds
 ### Signatures
 # * Choose Signature: iCloud
 # }
