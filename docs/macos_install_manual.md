@@ -16,6 +16,7 @@
 
 ## VimR.app
 
+* General > After Last Window Closes: Quit
 * System Settings > Privacy & Security > Full Disk Access: check
 
 ## Grammarly

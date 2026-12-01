@@ -502,7 +502,7 @@ defaults write com.apple.finder NewWindowTargetPath -string "file://$HOME/"
 # * Check "Enable Junk mail filtering"
 # * When junk mail arrives: Move it to the Junk mailbox
 ### Viewing
-# * Check "Automatically view next message after discarding or archiving a message"
+# * Uncheck "Automatically view next message after discarding or archiving a message"
 ### Composing
 # * Undo send delay: 30 seconds
 ### Signatures
