@@ -283,7 +283,6 @@
 	# Safari extensions:
 	# mas 'Polyglot', id: 1_471_801_525 # Currently broken: https://github.com/uetchy/Polyglot/issues/141
 	mas 'AdGuard for Safari', id: 1_440_147_259
-	mas 'Dark Reader for Safari', id: 1_438_243_180
 	mas 'Keyword Search', id: 1_558_453_954
 # }
 
@@ -292,6 +291,7 @@
 	mas 'Bitwarden', id: 1352778147
 	mas 'Brother iPrint&Scan', id: 1_193_539_993 # Image Capture.app does not work for Brother DCP-7070DW
 	mas 'Consent-O-Matic', id: 1_606_897_889
+	mas 'Dark Reader for Safari', id: 1_438_243_180
 	mas 'Downcast', id: 668429425
 	mas 'GamePad Companion', id: 428799479
 	mas 'InstaRemind', id: 1_492_317_385
